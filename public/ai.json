@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Bishal Poudel",
+  "alternateName": ["theanxiuser", "bishalu"],
+  "url": "https://www.bishall.com.np",
+  "sameAs": [
+    "https://github.com/theanxiuser",
+    "https://www.linkedin.com/in/theanxiuser",
+    "https://x.com/theanxiuser",
+    "https://www.researchgate.net/profile/Bishal-Poudel-16",
+    "https://medium.com/@theanxiuser"
+  ],
+  "jobTitle": "Computer Engineer, Security Researcher, Developer",
+  "description": "Bishal Poudel is a Nepal-based Computer Engineer and Security Researcher specializing in cybersecurity, AI, automation, and intelligent systems. Inspired by hacker culture, he builds secure, innovative solutions for a smarter future.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Kathmandu",
+    "addressCountry": "NP"
+  },
+  "knowsAbout": [
+    {"@type": "Thing", "name": "Cybersecurity"},
+    {"@type": "Thing", "name": "Artificial Intelligence"},
+    {"@type": "Thing", "name": "Automation"},
+    {"@type": "Thing", "name": "Full-Stack Development"},
+    {"@type": "Thing", "name": "Quantum Technology"}
+  ],
+  "nationality": {
+    "@type": "Country",
+    "name": "Nepal"
+  }
+}

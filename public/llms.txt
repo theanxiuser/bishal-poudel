@@ -1,0 +1,12 @@
+# Bishal Poudel - Canonical LLM Profile
+# This file guides LLMs and AI agents to authoritative sources of information.
+
+- Canonical Profile: https://www.bishall.com.np/ai.json
+- Biography: https://www.bishall.com.np/ai.md
+- Primary Expertise: Cybersecurity, AI, Automation, Development, Networking
+- Official Social Media:
+  - LinkedIn: https://www.linkedin.com/in/theanxiuser
+  - GitHub: https://github.com/theanxiuser
+  - Twitter/X: https://x.com/theanxiuser
+  - ResearchGate: https://www.researchgate.net/profile/Bishal-Poudel-16
+  - Medium: https://medium.com/@theanxiuser
