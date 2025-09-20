@@ -21,7 +21,7 @@ export const projects: Project[] = [
     description: "A portfolio website like terminal. Need to use by typing availale commands.",
     tech: ["Node.js", "TypeScript", "Terminal"],
     githubUrl: "https://github.com/theanxiuser/terminal-portfolio",
-    liveUrl: "term.bishall.com.np"
+    liveUrl: "https://terminal.bishall.com.np"
   },
   {
     id: "what-influences-a-hacker-to-be-a-black-hat",
