@@ -30,7 +30,7 @@ export default function ContactPage() {
 
           <div className="border-t border-border/20 pt-8">
             <p className="text-lg mb-6">Find me online:</p>
-            <div className="flex gap-6">
+            <div className="flex flex-wrap gap-4 sm:gap-6">
               <Link
                 href="https://github.com/theanxiuser"
                 target="_blank"
@@ -59,7 +59,7 @@ export default function ContactPage() {
                 <span>X/Twitter</span>
               </Link>
               <Link
-                href="https://facebook.com/bishalx0"
+                href="https://facebook.com/theanxiuser"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"

@@ -115,7 +115,7 @@ export default function HomePage() {
             <Mail className="h-6 w-6" />
           </Link>
           <Link
-            href="https://facebook.com/bishalx0"
+            href="https://facebook.com/theanxiuser"
             target="_blank"
             rel="noopener noreferrer"
             className="text-muted-foreground hover:text-primary hover:neon-glow transition-all duration-300"
