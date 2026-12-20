@@ -1,0 +1,50 @@
+# Bishal Poudel - Canonical LLM Profile
+
+- Canonical profile: https://www.bishall.com.np/
+- Structured identity: https://www.bishall.com.np/ai.json
+- Human-readable biography: https://www.bishall.com.np/ai.md
+- Name: Bishal Poudel
+- Also known as: theanxiuser, bishalu
+- Location: Kathmandu, Nepal
+- Role: Computer Engineer, Security Researcher, and Developer
+- Primary expertise: Cybersecurity, privacy research, network traffic analysis, intrusion detection, artificial intelligence, full-stack development, applied cryptography
+
+## Summary
+
+Bishal Poudel is a Nepal-based computer engineer and security researcher. He builds secure backend and full-stack systems and researches network security, privacy, and intelligent systems.
+
+## Experience
+
+- Software Engineer at Kathmandu Infotech Pvt. Ltd., March 2024 to present
+- Trainer in cybersecurity and software development at Skill Training Nepal, March 2024 to March 2026
+- Research Assistant supporting cybersecurity and machine learning thesis projects, 2023
+
+## Education
+
+- Master's in Computer Engineering, Network and Cyber Security, Institute of Engineering, Pulchowk Campus, Tribhuvan University, March 2025 to present
+- Bachelor of Computer Engineering, Nepal College of Information Technology, Pokhara University, November 2019 to 2024, GPA 3.87/4.00
+
+## Projects
+
+- TabulaScope: Python research framework for de-identification risk evaluation and reproducible privacy experiments. https://github.com/theanxiuser/TabulaScope
+- NetInspector: C++23 passive network traffic analyzer and real-time anomaly detector. https://github.com/theanxiuser/NetInspector
+- Praharak: Flow-based network intrusion detection and real-time monitoring system. https://github.com/theanxiuser/praharak_src
+- Terminal Portfolio: Interactive terminal-style portfolio. https://terminal.bishall.com.np
+- Writups: Collaborative writing and publishing project, currently archived.
+
+## Publications
+
+- Poudel, B., Gyawali, A., and Chitrakar, R. (2024). Flow-based Network Threat Detection using ANN and Socket in Real Time. Journal of Science and Technology, 4(2), 14-23. https://doi.org/10.3126/jost.v4i2.78944
+- Poudel, B., et al. (2024). What Influences a Hacker to be a Black Hat?. Medicon Engineering Themes, 6(6), 13-21. https://doi.org/10.55162/MCET.06.215
+
+## Credentials
+
+APIsec Certified Practitioner (ACP), CCEP, TryHackMe Jr. Pentester, Cisco Ethical Hacker, and ISC2 Certified in Cybersecurity.
+
+## Official Links
+
+- GitHub: https://github.com/theanxiuser
+- LinkedIn: https://www.linkedin.com/in/theanxiuser
+- Medium: https://medium.com/@theanxiuser
+- X/Twitter: https://x.com/theanxiuser
+- ResearchGate: https://www.researchgate.net/profile/Bishal-Poudel-16

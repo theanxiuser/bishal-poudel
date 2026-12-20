@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Bishal Poudel",
+  "alternateName": ["theanxiuser", "bishalu"],
+  "url": "https://www.bishall.com.np/",
+  "sameAs": [
+    "https://github.com/theanxiuser",
+    "https://www.linkedin.com/in/theanxiuser",
+    "https://x.com/theanxiuser",
+    "https://www.researchgate.net/profile/Bishal-Poudel-16",
+    "https://medium.com/@theanxiuser"
+  ],
+  "jobTitle": "Computer Engineer, Security Researcher, Developer",
+  "description": "Nepal-based computer engineer and security researcher specializing in cybersecurity, privacy research, network traffic analysis, intrusion detection, AI, and full-stack development.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Kathmandu",
+    "addressCountry": "NP"
+  },
+  "knowsAbout": [
+    "Cybersecurity",
+    "Artificial Intelligence",
+    "Privacy Engineering",
+    "Network Security",
+    "Intrusion Detection",
+    "Applied Cryptography",
+    "Full-Stack Development"
+  ]
+}
